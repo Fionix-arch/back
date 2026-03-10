@@ -1,0 +1,3 @@
+/home/Fion1x/dev-projects/sites/backend/main/build/CMakeFiles/main.dir
+/home/Fion1x/dev-projects/sites/backend/main/build/CMakeFiles/edit_cache.dir
+/home/Fion1x/dev-projects/sites/backend/main/build/CMakeFiles/rebuild_cache.dir

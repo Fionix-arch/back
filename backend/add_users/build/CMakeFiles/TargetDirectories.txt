@@ -1,0 +1,3 @@
+/home/Fion1x/dev-projects/sites/backend/add_users/build/CMakeFiles/chat.dir
+/home/Fion1x/dev-projects/sites/backend/add_users/build/CMakeFiles/edit_cache.dir
+/home/Fion1x/dev-projects/sites/backend/add_users/build/CMakeFiles/rebuild_cache.dir

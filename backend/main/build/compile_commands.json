@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/Fion1x/dev-projects/sites/backend/main/build",
+  "command": "/usr/sbin/c++ -g -std=gnu++20 -o CMakeFiles/main.dir/main.cpp.o -c /home/Fion1x/dev-projects/sites/backend/main/main.cpp",
+  "file": "/home/Fion1x/dev-projects/sites/backend/main/main.cpp",
+  "output": "/home/Fion1x/dev-projects/sites/backend/main/build/CMakeFiles/main.dir/main.cpp.o"
+}
+]

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/Fion1x/dev-projects/sites/backend/chat/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

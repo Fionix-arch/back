@@ -1,0 +1,20 @@
+{
+   "listeners": [
+      {
+         "address": "0.0.0.0",
+         "port": 8002
+      }
+   ],
+   "db_clients": [
+      {
+         "name": "db",
+         "rdbms": "postgresql",
+         "host": "127.0.0.1",
+         "port": 5432,
+         "dbname": "chat_db",
+         "user": "Fion1x",
+         "passwd": "nikitakravs",
+         "connection_number": 8
+      }
+   ]
+}
